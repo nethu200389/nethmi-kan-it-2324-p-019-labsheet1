@@ -1,1 +1,3 @@
-# nethmi-kan-it-2324-p-019-labsheet1
+My name: Nethmi
+Course: HNDIT
+Tgis is is my GitHub lab work 
